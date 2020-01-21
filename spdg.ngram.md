@@ -5,7 +5,7 @@
 Class implementation of n-gram extending Python's defaultdict.
 
 Parameters:
-- `n`: as in n-gram
+- `n`: in n-gram, length of its entries
 
 Available methods:
 - `ngram.norm()` : normalizes n-gram (makes its entries sum to 1). Should be called after creating n-gram 'by hand', e.g.:
@@ -45,7 +45,7 @@ Used to generate sequences from given n-gram.
 Randomly creates n-gram containing tuples (a_1, ... a_n) where a_i ∈ {0, 1, ... k - 1}.
 
 Parameters:
-- `n`: as in n-gram
+- `n`: n-ngram entry length
 - `entries`: expected number of entries in resulting n-gram
 - `k`: number of symbols used in n-gram creation
 - `min_var`: minium variance of n-gram probabilities
@@ -60,7 +60,7 @@ Create n-gram dictionary from set of sentences.
 
 Parameters:
 - `data`: num_samples x sample_length numpy array of ints
-- `n`: as in n-gram
+- `n`: n-gram entry length
 
 Returns: n-gram
 
@@ -72,6 +72,6 @@ Create ngram from data loader of labeled sequences.
 
 Parameters:
 - `data_loader`: pytorch data loader of labeled sequences
-- `n`: as in n-gram
+- `n`: n-gram entry length
 
 Returns: n-gram
